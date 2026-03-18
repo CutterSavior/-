@@ -1,0 +1,22 @@
+[
+  {
+    "id": 999,
+    "key_word": "提现慢 不敢再玩",
+    "is_text_match": true,
+    "is_display_name_match": false,
+    "is_sticker_pack_name_match": false,
+    "is_regex_model": false,
+    "is_ignore_case": true,
+    "is_ignore_admin": false,
+    "is_ignore_ordinary_members": false,
+    "reply_content": "<code>一般取款时间财务中心处理是3-15分钟，财务中心正在依序处理中，建议您目前可以先行稍作休息，耐心等待一下。\n※建议使用【NO钱包或USDT】充值提现 ✅ 高成功率的充值体验 充值提现秒到 ✅ 额外彩金回馈 ✅ 有效规避风控。★同时也可参与众多优惠活动★</code>\n\n<code>您的心情客服理解，也会一直为您跟进您的款项，目前网站财务中心确实正在依序处理您的款项，您也是网站游戏一段时间的会员了，还请您把心交给我们、信任我们，财务中心一定会尽速为您出款的，还请您安心。</code>\n\n<code>您好，因为网站游戏火红爆奖，出款人数较多，财务中心目前正在依序处理，还请您耐心等待一下。\n※建议您使用【NO钱包或USDT】充值提现 ✅ 高成功率的充值体验 充值提现秒到 ✅ 额外彩金回馈 ✅ 有效规避风控。</code>\n\n<code>由于提现订单较多，导致提现订单堆积，财务中心正在依序处理中，请您再耐心等候一下。\n※建议您使用【NO钱包或USDT】充值提现 ✅ 高成功率的充值体验 充值提现秒到 ✅ 额外彩金回馈 ✅ 有效规避风控。</code>\n\n<code>由于提款人较多，财务中心汇出也需要一点时间，已经为您催促了，请您稍晚查询一下您的提款银行卡，谢谢。\n※建议您使用【NO钱包或USDT】充值提现 ✅ 高成功率的充值体验 充值提现秒到 ✅ 额外彩金回馈 ✅ 有效规避风控。</code>",
+    "reply_buttons": [],
+    "del_key_word_msg_time": -1,
+    "del_reply_msg_time": -1,
+    "is_reply_confirm": false,
+    "limit_sender_type": "nothing",
+    "limit_sender_time": 0,
+    "category": "提款安慰-測試版",
+    "notes": "訊息包含模式：會員輸入包含任一關鍵詞即觸發"
+  }
+]
